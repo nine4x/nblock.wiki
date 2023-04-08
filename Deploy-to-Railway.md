@@ -1,6 +1,6 @@
 # Manual Link
 
-`https://github.com/[GITHUB USERNAME]/Ultraviolet-App.git`
+`https://github.com/[GITHUB USERNAME]/nblock.git`
 
 # Using templates
 
